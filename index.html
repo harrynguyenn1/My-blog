@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyBlog | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">MyBlog</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link hover:text-blue-500" href="#home">HOME</a></li>
+          <li class="nav-item"><a class="nav-link hover:text-blue-500" href="#about">ABOUT</a></li>
+          <li class="nav-item"><a class="nav-link hover:text-blue-500" href="#contact">CONTACT</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-outline-secondary btn-sm" id="darkModeToggle" type="button" aria-pressed="false">Dark mode</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="home">
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <h1 id="hero-title">Welcome to My Blog</h1>
+        <a class="btn btn-light btn-lg fw-semibold" href="#about">Read More</a>
+      </div>
+    </section>
+
+    <section class="container py-5" id="about">
+      <h2>About this blog</h2>
+      <p>Thoughts, stories, and ideas worth sharing.</p>
+    </section>
+
+    <section class="container pb-5 blog-list" id="blog-list" aria-labelledby="blog-list-title">
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-4">
+        <div class="lg:col-span-3">
+          <div class="blog-list-header">
+            <h2 class="blog-list-title" id="blog-list-title">Blog List</h2>
+            <p class="blog-list-intro">Explore the latest stories and ideas.</p>
+          </div>
+          <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <article class="blog-card" id="post-web-development" data-post-content="Learn how HTML structures a page, CSS brings it to life, and JavaScript adds interactivity. Start with a small project, practice one concept at a time, and use your browser's developer tools to understand how your code works.">
+              <img class="blog-card-image" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop displaying a web development workspace" loading="lazy">
+              <div class="blog-card-content">
+                <h3 class="blog-card-title">Getting Started with Web Development</h3>
+                <p class="blog-card-description">A friendly introduction to the tools and ideas behind building for the web.</p>
+                <button class="blog-read-link" type="button" data-bs-toggle="modal" data-bs-target="#postModal" data-post-id="post-web-development">Read</button>
+              </div>
+            </article>
+
+            <article class="blog-card" id="post-daily-habits" data-post-content="Build a habit by making it small, specific, and easy to repeat. Choose a regular time, connect the habit to something you already do, and keep track of your progress. Consistency matters more than doing everything perfectly.">
+              <img class="blog-card-image" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Person working on a laptop" loading="lazy">
+              <div class="blog-card-content">
+                <h3 class="blog-card-title">Building Better Daily Habits</h3>
+                <p class="blog-card-description">Small, consistent routines can make room for more focused and creative work.</p>
+                <button class="blog-read-link" type="button" data-bs-toggle="modal" data-bs-target="#postModal" data-post-id="post-daily-habits">Read</button>
+              </div>
+            </article>
+
+            <article class="blog-card" id="post-finding-inspiration" data-post-content="Inspiration often begins with paying attention. Keep a note of questions, conversations, and details that stand out during the day. Revisiting those observations can help you connect ideas and find a fresh starting point for your next project.">
+              <img class="blog-card-image" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Notebook and coffee on a desk" loading="lazy">
+              <div class="blog-card-content">
+                <h3 class="blog-card-title">Finding Inspiration in Everyday Life</h3>
+                <p class="blog-card-description">Look closer at the ordinary moments that can spark your next great idea.</p>
+                <button class="blog-read-link" type="button" data-bs-toggle="modal" data-bs-target="#postModal" data-post-id="post-finding-inspiration">Read</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <aside class="space-y-8 lg:col-span-1" aria-label="Blog sidebar">
+          <section aria-labelledby="recent-posts-title">
+            <h2 class="mb-3 text-xl font-semibold" id="recent-posts-title">Recent Posts</h2>
+            <ul class="blog-card sidebar-list border border-gray-200">
+              <li><a class="sidebar-list-link block px-4 py-3 text-gray-700 transition hover:bg-blue-50 hover:text-blue-700" href="#post-web-development">Getting Started with Web Development</a></li>
+              <li><a class="sidebar-list-link block px-4 py-3 text-gray-700 transition hover:bg-blue-50 hover:text-blue-700" href="#post-daily-habits">Building Better Daily Habits</a></li>
+              <li><a class="sidebar-list-link block px-4 py-3 text-gray-700 transition hover:bg-blue-50 hover:text-blue-700" href="#post-finding-inspiration">Finding Inspiration in Everyday Life</a></li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="featured-post-title">
+            <h2 class="mb-3 text-xl font-semibold" id="featured-post-title">Featured Post</h2>
+            <article class="blog-card">
+              <img class="blog-card-image" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop displaying a web development workspace" loading="lazy">
+              <div class="blog-card-content">
+                <h3 class="blog-card-title">Getting Started with Web Development</h3>
+                <p class="blog-card-description">Learn the core building blocks of the web and start making your first project.</p>
+                <button class="blog-read-link" type="button" data-bs-toggle="modal" data-bs-target="#postModal" data-post-id="post-web-development">Read</button>
+              </div>
+            </article>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container flex flex-col items-center justify-between gap-4 py-6 sm:flex-row">
+      <p class="footer-copyright text-center sm:text-left">&copy; <span id="copyrightYear"></span> MyBlog. All rights reserved.</p>
+      <nav aria-label="Social media">
+        <ul class="social-links">
+          <li><a class="social-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="postModal" tabindex="-1" aria-labelledby="postModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="postModalLabel"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-0" id="postModalBody"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
